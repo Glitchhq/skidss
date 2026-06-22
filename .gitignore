@@ -1,0 +1,10 @@
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+/build/
+/.tools/
+.DS_Store
+/dist/_interp_test.lua
+/data/
+/.claude/
